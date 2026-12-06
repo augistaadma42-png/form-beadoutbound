@@ -10,11 +10,26 @@ class LokasiSeeder extends Seeder
     public function run(): void
     {
         $lokasi = [
-            'Surabaya',
-            'Tulungagung',
             'Kediri',
+            'Surabaya',
             'Trenggalek',
+            'Gresik',
             'Nganjuk',
+            'Tulungagung',
+            'Mojokerto',
+            'Madiun',
+            'Jombang',
+            'Magetan',
+            'Blitar',
+            'Pacitan',
+            'Pasuruan',
+            'Probolinggo',
+            'Batu',
+            'Bojonegoro',
+            'Ngawi',
+            'Malang',
+            'Lamongan',
+            'Bromo',
         ];
 
         foreach ($lokasi as $nama) {
